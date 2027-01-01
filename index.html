@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ôn vấn đáp Kiến trúc Phần mềm</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <span class="brand-dot"></span>
+        <span class="brand-title">Kiến trúc Phần mềm</span>
+      </div>
+
+      <nav class="nav" role="tablist">
+        <button class="nav-tab active" data-tab="knowledge" role="tab">Kiến thức</button>
+        <button class="nav-tab" data-tab="practice" role="tab">Bài tập từng bài</button>
+        <button class="nav-tab" data-tab="summary" role="tab">Tổng hợp</button>
+      </nav>
+
+      <div class="topbar-right">
+        <div class="search-wrap">
+          <input id="globalSearch" type="search" placeholder="Tìm nhanh..." autocomplete="off" />
+          <div id="searchDropdown" class="search-dropdown hidden"></div>
+        </div>
+        <span id="progressBadge" class="progress-text">0/160 thuộc</span>
+        <button id="resetProgress" class="icon-btn" title="Đặt lại tiến độ" aria-label="Đặt lại">↺</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="shell">
+    <!-- TAB 1: KIẾN THỨC (GIỮ NGUYÊN) -->
+    <section id="view-knowledge" class="view active">
+      <div class="split">
+        <aside class="sidebar">
+          <div class="side-label">
+            <span>11 Bài giảng</span>
+            <span id="studiedCount">0/11</span>
+          </div>
+          <div id="lessonList" class="side-list"></div>
+
+          <div class="side-sep"></div>
+          <div class="side-label"><span>Tóm tắt nhanh</span></div>
+          <button id="navCompare" class="side-item">
+            <span class="side-idx">⇄</span>
+            <span class="side-name">Phân biệt 22 cặp dễ nhầm</span>
+          </button>
+        </aside>
+
+        <article id="knowledgeMain" class="doc"></article>
+      </div>
+    </section>
+
+    <!-- TAB 2: BÀI TẬP TỪNG BÀI (DẠNG VẤN ĐÁP) -->
+    <section id="view-practice" class="view">
+      <div class="split">
+        <aside class="sidebar">
+          <div class="side-label">
+            <span>Chủ đề luyện tập</span>
+            <span id="topicMasteredCount">0/160</span>
+          </div>
+          <div id="practiceTopicList" class="side-list"></div>
+        </aside>
+
+        <div id="practiceMain" class="practice-col"></div>
+      </div>
+    </section>
+
+    <!-- TAB 3: TỔNG HỢP (LUYỆN VẤN ĐÁP NGẪU NHIÊN) -->
+    <section id="view-summary" class="view">
+      <div class="summary-split">
+        <div class="summary-left">
+          <div class="doc-kicker">Ôn thi cuối kỳ · Hình thức vấn đáp</div>
+          <h1 class="sum-title">Luyện vấn đáp tổng hợp</h1>
+          <p class="muted" style="margin-bottom:18px;">
+            Ngân hàng <strong id="totalBankCount" style="color:var(--text);">160</strong> câu hỏi vấn đáp lấy từ 11 bài giảng, đề cương mở rộng và tình huống thiết kế thực chiến. Câu chưa thuộc luôn được ưu tiên hỏi trước.
+          </p>
+
+          <div class="guide-box">
+            <div class="guide-head">Khung trả lời 4 bước ăn điểm cao</div>
+            <ol class="guide-steps">
+              <li><strong>Là gì</strong> — chốt định nghĩa trong một câu rõ ràng.</li>
+              <li><strong>Giải quyết vấn đề gì</strong> — cơ chế, cách làm và khi nào dùng.</li>
+              <li><strong>Ví dụ cụ thể</strong> — ví dụ từ slide hoặc hệ thống thực tế.</li>
+              <li><strong>Đánh đổi &amp; phân biệt</strong> — nhược điểm, khi nào KHÔNG dùng và phân biệt cặp dễ nhầm.</li>
+            </ol>
+          </div>
+
+          <div class="sub-heading" style="margin-top:24px;">Tiến độ theo từng bài (bấm để lọc)</div>
+          <div id="summaryProgressList" class="prog-bars"></div>
+        </div>
+
+        <div class="summary-right">
+          <div id="summaryDrillCard" class="drill-card" aria-live="polite"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Slide Image Lightbox -->
+  <div id="lightbox" class="lightbox hidden" role="dialog" aria-modal="true">
+    <button id="lightboxClose" class="lightbox-close" aria-label="Đóng">✕</button>
+    <img id="lightboxImg" src="" alt="" />
+    <p id="lightboxCaption"></p>
+  </div>
+
+  <script src="data/lessons_1.js"></script>
+  <script src="data/lessons_2.js"></script>
+  <script src="data/diagrams.js"></script>
+  <script src="data/pairs.js"></script>
+  <script src="data/oral_1.js"></script>
+  <script src="data/oral_2.js"></script>
+  <script src="data/oral_3.js"></script>
+  <script src="data/oral_4.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
