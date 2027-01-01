@@ -635,7 +635,7 @@ window.KTPM_DATA.oralQuestions.push(
     q: "Nêu 9 bước hướng dẫn thiết kế kiến trúc phân lớp (Layered Application).",
     a: [
       "(1) Chọn chiến lược phân lớp (logic thuần hay cả vật lý) · (2) Xác định các lớp cần thiết (Presentation, Service, Business, Data Access).",
-      "(3) Quyết định cách phân bố lớp và thành phần · (4) Quyết định có sát nhập (gộp) lớp không · (5) Đặt quy tắc tương tác giữa các lớp.",
+      "(3) Quyết định cách phân bố lớp và thành phần · (4) Quyết định có sáp nhập (gộp) lớp không · (5) Đặt quy tắc tương tác giữa các lớp.",
       "(6) Xác định các mối quan tâm chung (Cross-cutting concerns) · (7) Định nghĩa giao diện cho các lớp · (8) Chọn phương án triển khai · (9) Chọn giao thức truyền thông."
     ],
     f: "Tại sao bước 9 (chọn giao thức truyền thông) lại có tác động lớn tới kiến trúc? Vì giao thức (HTTP/REST, gRPC, TCP, AMQP, TLS) ảnh hưởng trực tiếp tới hiệu năng, độ trễ, an ninh và khả năng tích hợp hệ khác.",
@@ -664,7 +664,7 @@ window.KTPM_DATA.oralQuestions.push(
   },
   {
     id: "d10", topic: "f05", kind: "Tình huống",
-    q: "Khi nào nên thêm Services Layer và khi nào nên sát nhập (gộp) lớp trong thiết kế ứng dụng phân lớp?",
+    q: "Khi nào nên thêm Services Layer và khi nào nên sáp nhập (gộp) lớp trong thiết kế ứng dụng phân lớp?",
     a: [
       "<b>Thêm Services Layer:</b> khi ứng dụng cần mở chức năng cho các hệ thống bên ngoài (External Systems / Service Consumers) qua Service Interfaces và Message Types chuẩn.",
       "<b>Gộp Business + Presentation:</b> khi ứng dụng có rất ít luật nghiệp vụ (VD app nhập liệu CRUD đơn giản).",
